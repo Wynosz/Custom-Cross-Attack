@@ -1,6 +1,6 @@
 plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
 
-def mc = (project.findProperty('mc') ?: '1.21.11').toString()
+def mc = (project.findProperty('mc') ?: '1.21.4').toString()
 def yarn = ['1.21.1': 'build.3', '1.21.4': 'build.8', '1.21.5': 'build.1',
             '1.21.6': 'build.1', '1.21.11': 'build.4']
 if (!yarn[mc]) throw new GradleException("Nieobslugiwana wersja: ${mc}")
